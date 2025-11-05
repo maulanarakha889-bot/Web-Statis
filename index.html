@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seputar Hobi — Final</title>
+
+  <!-- Favicon (SVG data URI) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎧</text></svg>">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="brand">Seputar Hobi</div>
+      <ul class="nav-links">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#gallery">Galeri</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#about">Tentang</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- HERO dengan video background -->
+  <main>
+    <section id="home" class="hero fade-section">
+      <video autoplay muted loop playsinline class="hero-video">
+        <source src="assets/videos/particles.mp4" type="video/mp4" />
+        <!-- fallback: nothing -->
+      </video>
+
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <h1>Temukan Hobi yang Membuatmu Bahagia</h1>
+        <p>Eksplorasi, bereksperimen, dan temukan hal yang membuat harimu lebih bermakna.</p>
+        <div class="hero-cta">
+          <button id="explore-btn" class="btn">Mulai Eksplorasi</button>
+          <a href="#about" class="btn ghost">Tentang</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERI -->
+    <section id="gallery" class="fade-section">
+      <h2>Galeri Hobi</h2>
+      <div class="gallery">
+        <div class="card">
+          <div class="card-media"><img src="assets/videos/fotografi.jpg" alt="Fotografi"></div>
+          <div class="card-body"><h3>Fotografi</h3><p>Menangkap momen, cerita dalam satu bingkai.</p></div>
+        </div>
+
+        <div class="card">
+          <div class="card-media"><img src="assets/videos/musik.jpg" alt="Musik"></div>
+          <div class="card-body"><h3>Musik</h3><p>Nada, ritme, dan perasaan jadi satu.</p></div>
+        </div>
+
+        <div class="card">
+          <div class="card-media"><img src="assets/videos/gaming.jpg" alt="Gaming"></div>
+          <div class="card-body"><h3>Gaming</h3><p>Strategi, teamwork, dan tantangan seru.</p></div>
+        </div>
+
+        <div class="card">
+          <div class="card-media"><img src="assets/videos/melukis.jpg" alt="Melukis"></div>
+          <div class="card-body"><h3>Melukis</h3><p>Mengekspresikan ide lewat warna dan bentuk.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTIKEL -->
+    <section id="artikel" class="fade-section">
+      <h2>Artikel & Inspirasi</h2>
+      <div class="articles">
+        <article>
+          <h3>Manfaat Memiliki Hobi di Tengah Kesibukan</h3>
+          <p>Hobi membantu kita melepaskan stres, meningkatkan fokus, dan menjaga keseimbangan hidup.</p>
+        </article>
+
+        <article>
+          <h3>5 Hobi Kreatif yang Bisa Kamu Coba di Rumah</h3>
+          <p>Dari melukis digital sampai membuat podcast — semuanya bisa dimulai dari rumah!</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="fade-section">
+      <h2>Tentang Website Ini</h2>
+      <p>Website ini dibuat untuk berbagi inspirasi seputar hobi dengan tampilan elegan. Semoga kamu menemukan sesuatu yang membuatmu semangat setiap hari.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p id="quote">"Hobi bukan pelarian, tapi cara menemukan jati diri."</p>
+    <p class="footer-note">© 2025 Seputar Hobi — by RhDEV</p>
+  </footer>
+
+  <button id="scrollTopBtn" aria-label="Scroll ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
